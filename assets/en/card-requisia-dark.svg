@@ -1,0 +1,10 @@
+<svg viewBox="0 0 410 148" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Requisia">
+  <rect x="0.5" y="0.5" width="409" height="147" rx="10" fill="#121720" stroke="#30363d"/>
+  <circle cx="24" cy="26" r="4" fill="#22d3ee"/>
+  <text x="36" y="31" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Requisia</text>
+  
+  <text x="20" y="51" fill="#22d3ee" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Full-Stack · Engineering tool</text>
+  <text x="20" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.2">Web workspace for structured, traceable requirements</text>
+  <text x="20" y="93" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.2">(MoSCoW), RTM matrix, and PDF, Markdown &amp; CSV exports.</text>
+  <rect x="20" y="110" width="67" height="22" rx="5" fill="#1c222d" stroke="#30363d"/><text x="53.5" y="124.5" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Next.js</text><rect x="95" y="110" width="67" height="22" rx="5" fill="#1c222d" stroke="#30363d"/><text x="128.5" y="124.5" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Drizzle</text><rect x="170" y="110" width="88" height="22" rx="5" fill="#1c222d" stroke="#30363d"/><text x="214.0" y="124.5" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">PostgreSQL</text>
+</svg>

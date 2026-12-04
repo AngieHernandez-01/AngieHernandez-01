@@ -1,0 +1,78 @@
+<svg viewBox="0 0 840 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Angie Hernández — Full-Stack Software Engineer">
+  <style>
+    @keyframes signalDash {
+      from { stroke-dashoffset: 180; }
+      to { stroke-dashoffset: 0; }
+    }
+    .signal-line {
+      stroke-dasharray: 28 152;
+      animation: signalDash 5.5s linear infinite;
+    }
+  </style>
+  <defs>
+    <linearGradient id="proDBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#111622"/>
+    </linearGradient>
+    <radialGradient id="proDSpot" cx="82%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="proDGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="proDMaskGrad" cx="72%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08"/>
+    </radialGradient>
+    <mask id="proDGridMask">
+      <rect width="840" height="190" fill="url(#proDMaskGrad)"/>
+    </mask>
+    <linearGradient id="proDLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="dClip">
+      <rect width="840" height="190" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#dClip)">
+    <rect width="840" height="190" fill="url(#proDBg)"/>
+    <rect width="840" height="190" fill="url(#proDGrid)" mask="url(#proDGridMask)"/>
+    <rect width="840" height="190" fill="url(#proDSpot)"/>
+    <line x1="0" y1="0.5" x2="840" y2="0.5" stroke="url(#proDLine)" stroke-width="1"/>
+
+    <g transform="translate(556, 30)">
+      <rect x="0" y="0" width="244" height="130" rx="8" fill="#0d1117" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.09"/>
+      <circle cx="16" cy="14" r="2.5" fill="#475569"/>
+      <circle cx="26" cy="14" r="2.5" fill="#475569"/>
+      <circle cx="36" cy="14" r="2.5" fill="#475569"/>
+      <line x1="0" y1="26" x2="244" y2="26" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="228" y="17" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">architecture.ts</text>
+
+      <rect x="18" y="40" width="84" height="26" rx="4" fill="#161b22" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="60" y="56" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Frontend UI</text>
+
+      <rect x="142" y="40" width="84" height="26" rx="4" fill="#161b22" stroke="#818cf8" stroke-opacity="0.45"/>
+      <text x="184" y="56" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">API / Core</text>
+
+      <rect x="80" y="92" width="84" height="24" rx="4" fill="#161b22" stroke="#ffffff" stroke-opacity="0.18"/>
+      <text x="122" y="107" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">PostgreSQL</text>
+
+      <path d="M 102 53 L 142 53" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+      <path class="signal-line" d="M 102 53 L 142 53" stroke="#38bdf8" stroke-width="1.2"/>
+      <path d="M 60 66 L 60 79 L 106 79 L 106 92" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+      <path d="M 184 66 L 184 79 L 138 79 L 138 92" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+    </g>
+
+    <text x="40" y="54" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.8" font-weight="600">FULL-STACK SOFTWARE ENGINEER</text>
+    <text x="40" y="102" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Angie Hernández</text>
+    <text x="40" y="130" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Web interfaces, backend architecture &amp; digital products</text>
+    <line x1="40" y1="149" x2="210" y2="149" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="40" y="168" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">angiehernandez.dev  ·  info@angiehernandez.dev</text>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="189" rx="10" fill="none" stroke="#30363d"/>
+</svg>
