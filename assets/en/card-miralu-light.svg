@@ -2,7 +2,7 @@
   <rect x="0.5" y="0.5" width="359" height="177" rx="10" fill="#f8fafc" stroke="#d0d7de"/>
   <circle cx="25" cy="29" r="4.5" fill="#7c3aed"/>
   <text x="38" y="35" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Miralú</text>
-  
+  <text x="340" y="34" text-anchor="end" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">miralu.angiehernandez.dev ↗</text>
   <text x="20" y="57" fill="#7c3aed" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Frontend &amp; Data · Digital product</text>
   <text x="20" y="83" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Parent-curated video library for young</text>
   <text x="20" y="102" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">children with profile approvals and</text>

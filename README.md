@@ -23,18 +23,22 @@ I build web products end to end — from relational data modeling and backend bu
 <table>
   <tr>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/en/card-requisia-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/en/card-requisia-light.svg" />
-        <img alt="Requisia — Requirements Engineering Workspace" src="./assets/en/card-requisia-dark.svg" width="100%" />
-      </picture>
+      <a href="https://requisia.angiehernandez.dev" target="_blank" rel="noopener noreferrer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/en/card-requisia-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/en/card-requisia-light.svg" />
+          <img alt="Requisia — Requirements Engineering Workspace" src="./assets/en/card-requisia-dark.svg" width="100%" />
+        </picture>
+      </a>
     </td>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/en/card-miralu-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/en/card-miralu-light.svg" />
-        <img alt="Miralú — Parent-Curated Video Library" src="./assets/en/card-miralu-dark.svg" width="100%" />
-      </picture>
+      <a href="https://miralu.angiehernandez.dev" target="_blank" rel="noopener noreferrer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/en/card-miralu-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/en/card-miralu-light.svg" />
+          <img alt="Miralú — Parent-Curated Video Library" src="./assets/en/card-miralu-dark.svg" width="100%" />
+        </picture>
+      </a>
     </td>
   </tr>
   <tr>
@@ -95,18 +99,22 @@ Construyo productos web de principio a fin: desde el modelado de datos relaciona
 <table>
   <tr>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/es/card-requisia-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/es/card-requisia-light.svg" />
-        <img alt="Requisia — Herramienta de Ingeniería de Requisitos" src="./assets/es/card-requisia-dark.svg" width="100%" />
-      </picture>
+      <a href="https://requisia.angiehernandez.dev" target="_blank" rel="noopener noreferrer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/es/card-requisia-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/es/card-requisia-light.svg" />
+          <img alt="Requisia — Herramienta de Ingeniería de Requisitos" src="./assets/es/card-requisia-dark.svg" width="100%" />
+        </picture>
+      </a>
     </td>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/es/card-miralu-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/es/card-miralu-light.svg" />
-        <img alt="Miralú — Biblioteca de Videos Curada" src="./assets/es/card-miralu-dark.svg" width="100%" />
-      </picture>
+      <a href="https://miralu.angiehernandez.dev" target="_blank" rel="noopener noreferrer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/es/card-miralu-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/es/card-miralu-light.svg" />
+          <img alt="Miralú — Biblioteca de Videos Curada" src="./assets/es/card-miralu-dark.svg" width="100%" />
+        </picture>
+      </a>
     </td>
   </tr>
   <tr>
